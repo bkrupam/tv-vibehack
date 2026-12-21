@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Home</string>
+    <string name="inputs">Quellen</string>
+    <string name="wifi">WLAN</string>
+    <string name="settings">Einstellungen</string>
+    <string name="choose_input">Quellen</string>
+    <string name="connected">Verbunden</string>
+    <string name="standby">Standby</string>
+    <string name="not_connected">Kein Gerät</string>
+    <string name="live_tv">Live TV</string>
+    <string name="no_inputs">Keine Quellen gefunden</string>
+    <string name="good_morning">Guten Morgen</string>
+    <string name="good_afternoon">Guten Tag</string>
+    <string name="good_evening">Guten Abend</string>
+    <string name="good_night">Gute Nacht</string>
+    <string name="ethernet">LAN</string>
+    <string name="offline">Offline</string>
+    <string name="not_available">Auf diesem TV nicht verfügbar</string>
+    <string name="cant_open">%1$s lässt sich nicht öffnen</string>
+    <string name="date_format">EEEE, d. MMMM</string>
+    <string name="dream_name">Uhr</string>
+    <string name="search_movies">Filme &amp; Serien suchen</string>
+    <string name="search_credits">Filmdaten: TMDB · Streaming-Verfügbarkeit: JustWatch · Indien\nDieses Produkt verwendet die TMDB-API, wird aber nicht von TMDB unterstützt oder zertifiziert.</string>
+    <string name="search_rent">Leihen</string>
+    <string name="search_buy">Kaufen</string>
+    <string name="search_credentials_error">Der Zugang zur Filmsuche muss geprüft werden. Deine Apps sind weiterhin verfügbar.</string>
+    <string name="about_home">Über Home</string>
+    <string name="settings_about_hint">Einstellungen. Gedrückt halten für Über Home.</string>
+    <string name="search_short_empty">Keine Ergebnisse</string>
+    <string name="search_short_error">Suche fehlgeschlagen. Erneut versuchen.</string>
+    <string name="search_not_listed">Bei deinen Apps nicht aufgeführt</string>
+    <string name="search_availability_error">Verfügbarkeit unbekannt</string>
+    <string name="search_no_app">Keine verfügbare App auf diesem TV gefunden</string>
+    <string name="search_checking_short">Verfügbarkeit wird geprüft…</string>
+    <string name="search_voice">Per Sprache suchen</string>
+    <string name="search_voice_prompt">Film- oder Serientitel sagen</string>
+    <string name="search_voice_unavailable">Sprachsuche nicht verfügbar. Der Sprachdienst des TVs muss aktiviert werden.</string>
+    <string name="search_voice_retry">Kein Titel erkannt. Bitte erneut versuchen.</string>
+    <string name="search_voice_home_hint">Filme und Serien suchen. OK für die Sprachsuche gedrückt halten.</string>
+    <string name="search_voice_listening">Ich höre zu…</string>
+    <string name="search_voice_recognizing">Wird erkannt…</string>
+    <string name="search_voice_cancel">Sprachsuche abbrechen</string>
+    <string name="search_voice_permission">Erlaube den Mikrofonzugriff für die Sprachsuche.</string>
+    <string name="search_voice_network">Sprachsuche konnte keine Verbindung herstellen. Erneut versuchen.</string>
+</resources>
