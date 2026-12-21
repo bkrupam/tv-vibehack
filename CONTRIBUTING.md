@@ -1,6 +1,12 @@
 # Contributing
 
-Thanks for helping more TVs lose their ads. Three kinds of contributions are especially welcome.
+The launcher and debloating guidelines below come from [Gathin’s Clean Your TV](https://github.com/Gathin23/cleanyourtv) (formerly tv-vibehack). For improvements to the original launcher or TV debloating tools, please consider contributing upstream. For this independent extension, issues and pull requests about movie and TV show search are welcome here.
+
+The search feature makes on-demand network requests to TMDB and uses the configured speech recognition service only when voice search is activated. Keep the original lightweight, D-pad-friendly experience and never commit API tokens.
+
+## Upstream contribution guidelines
+
+The following are preserved from the original project.
 
 ## 1. Add your TV model
 
@@ -25,7 +31,7 @@ is reversible from the TV's own settings if the tools are gone.
 ## 2. Improve the launcher
 
 The launcher lives in `launcher/` and is deliberately small: plain Java, AndroidX RecyclerView and
-DynamicAnimation, no Kotlin, no Compose, no network. It targets TVs with 1 GB of RAM, so:
+DynamicAnimation, no Kotlin, no Compose, no network in the original home screen. It targets TVs with 1 GB of RAM, so:
 
 - No blur, no video backgrounds, no polling, no background services.
 - Anything that depends on a specific TV goes in `app/src/main/res/values/config.xml`, not in code.
@@ -51,7 +57,7 @@ brand-specific knowledge in `examples/`.
 `tools/tv.py` and `tools/b64push.py` exist because the stock `adb` is blocked on recent macOS. If
 you find a cleaner workaround, open an issue first.
 
-## Pull requests
+## Pull requests to the original project
 
 - One topic per PR. Small is fine.
 - Say which TV you tested on.

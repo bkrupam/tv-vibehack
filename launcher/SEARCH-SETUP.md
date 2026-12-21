@@ -1,4 +1,6 @@
-# Movie and show search
+# Movie and show search — extension by Rupam Banik
+
+This feature extends [Gathin’s Clean Your TV launcher](https://github.com/Gathin23/cleanyourtv). It is not part of the original project snapshot.
 
 1. Create an account at https://www.themoviedb.org/signup.
 2. Request API access under https://www.themoviedb.org/settings/api.
@@ -14,7 +16,7 @@ Select the microphone beside the search field, or hold OK on the Home search bar
 
 The remote’s dedicated Assistant/voice-assist key is handled by Android and cannot be intercepted as an ordinary app key. It has not been remapped. The in-app microphone is the launcher’s entry point for voice input.
 
-With explicit user approval, Google TV speech (`com.google.android.katniss`) and Sony’s voice integration (`com.sony.dtv.assistantadapter`) have been re-enabled, and `voice_recognition_service` restored. Global `assistant` and `voice_interaction_service` bindings remain empty. Spoken requests may be processed by Google online. The pre-change voice settings and performance baseline are saved in `backup/voice-enable-2026-11-08/`. No casting components are required by this feature.
+During testing on a Sony TV, Google TV speech (`com.google.android.katniss`) and Sony’s voice integration (`com.sony.dtv.assistantadapter`) have been re-enabled, and `voice_recognition_service` restored. Global `assistant` and `voice_interaction_service` bindings remain empty. Spoken requests may be processed by Google online. The pre-change voice settings and performance baseline were retained locally (not included in the public repository). No casting components are required by this feature.
 
 Selecting a card opens the first installed app listed for that title, in this stable order: Netflix, Prime Video, JioHotstar, SonyLIV, MX Player, FanCode. It opens the app home screen; direct links to the title are deferred. Unknown availability is shown as unknown and never guessed. Rental and purchase listings retain their labels. JioCinema maps to JioHotstar. FanCode is matched when present in the movie/TV catalog; live sports are outside this catalog.
 
@@ -22,7 +24,7 @@ The look follows the launcher: black background, Outfit type, rounded artwork, a
 
 On Home, Search sits below the clock and top controls, separate from the focused app heading. It uses 28 dp horizontal and 16 dp vertical inner padding, with 28 dp above and 12 dp below the bar. Up from a dock app focuses Search; Down returns to that app. It stays visible while browsing lower app rows.
 
-The debug build, Android lint, and three catalog unit tests pass. The pre-search launcher APK is saved at `backup/launcher-before-search-2026-11-08.apk` for rollback.
+The debug build, Android lint, and three catalog unit tests pass. The pre-search launcher APK was retained locally for rollback (not included in the public repository).
 
 API docs:
 - Official TMDB logo (paths and gradient preserved in `res/drawable/tmdb_logo.xml`): https://www.themoviedb.org/assets/v4/logos/v2/blue_short-8e7b30f73a4020692ccca9c88bafe5dcb6f8a62a4c6bc55cd9ba82bb2cd95f6c.svg
@@ -38,4 +40,4 @@ JAVA_HOME=$(/usr/libexec/java_home -v 17) ANDROID_HOME="$HOME/Library/Android/sd
 ~/Library/Android/sdk/platform-tools/adb -s TV_IP:5555 install -r app/build/outputs/apk/debug/app-debug.apk
 ```
 
-Verified on November 8, 2026: the user confirmed the remote microphone indicator and spoken-title search results, including with global Assistant bindings empty. Idle sampling found no active recorder or voice service and 0.0% CPU for launcher/voice processes in two short samples; Google cached processes used about 112 MiB PSS, with about 543 MiB system memory available. Full measurements and pre-change configuration: `backup/voice-enable-2026-11-08/REPORT.md`.
+Verified on November 8, 2026: the user confirmed the remote microphone indicator and spoken-title search results, including with global Assistant bindings empty. Idle sampling found no active recorder or voice service and 0.0% CPU for launcher/voice processes in two short samples; Google cached processes used about 112 MiB PSS, with about 543 MiB system memory available. Full measurements and pre-change configuration were retained locally.

@@ -1,5 +1,7 @@
 # The prompt
 
+> Original setup prompt from [Gathin’s Clean Your TV](https://github.com/Gathin23/cleanyourtv) (formerly tv-vibehack). This modified repository adds movie and TV show search; see [the search setup guide](launcher/SEARCH-SETUP.md) for its separate configuration.
+
 Paste this into Claude Code (or another coding assistant with shell access) on a computer that is
 on the same Wi-Fi as the TV. Works on Android TV / Google TV sets (Xiaomi, TCL, Hisense, Sony,
 OnePlus, Realme, Nvidia Shield and most others). It will not work on Samsung Tizen, LG webOS or

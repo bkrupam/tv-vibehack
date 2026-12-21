@@ -1,5 +1,7 @@
 # Examples
 
+These TV-specific debloat examples originate from [Gathin’s Clean Your TV](https://github.com/Gathin23/cleanyourtv) and its community contributors.
+
 One folder per TV model, each with a `debloat.txt` listing the packages that are safe to disable
 on that firmware, grouped and commented. These are starting points: comment out anything you use.
 
